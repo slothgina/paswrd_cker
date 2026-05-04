@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "paswrd_cker", "paswrd_cker", "{8589B93E-A7D5-33BD-3123-2B03BD9B1DC4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject", "paswrd_cker\TestProject\TestProject.csproj", "{844EF06A-D8BD-4803-6234-2A2D6B208AC2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{844EF06A-D8BD-4803-6234-2A2D6B208AC2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{844EF06A-D8BD-4803-6234-2A2D6B208AC2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{844EF06A-D8BD-4803-6234-2A2D6B208AC2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{844EF06A-D8BD-4803-6234-2A2D6B208AC2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{844EF06A-D8BD-4803-6234-2A2D6B208AC2} = {8589B93E-A7D5-33BD-3123-2B03BD9B1DC4}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6B234D1B-171E-4B50-A384-7503C26C7302}
+	EndGlobalSection
+EndGlobal
