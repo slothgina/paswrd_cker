@@ -24,6 +24,7 @@ The program:
 
 ## Example Output
 === Password Strength Evaluator ===
+
 Enter a password: Sloth$3c2026
 
 Password Score: 5/5
